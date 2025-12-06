@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "ad": "Anıtkabir",
+    "lat": 39.925967,
+    "lng": 32.836130,
+    "aciklama": "Türkiye Cumhuriyeti'nin kurucusu Mustafa Kemal Atatürk'ün anıt mezarı.",
+    "resim": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&h=400&fit=crop"
+  },
+  {
+    "id": 2,
+    "ad": "Ankara Kalesi",
+    "lat": 39.9260,
+    "lng": 32.8590,
+    "aciklama": "Tarihi surları ve eski mahalleleriyle ünlü, şehrin sembolik kalesi.",
+    "resim": "https://images.unsplash.com/photo-1571624436575-2f8f5e370a09?w=600&h=400&fit=crop"
+  },
+  {
+    "id": 3,
+    "ad": "Anadolu Medeniyetleri Müzesi",
+    "lat": 39.9208,
+    "lng": 32.8541,
+    "aciklama": "Anadolu'nun zengin arkeolojik mirasını sergileyen önemli müze.",
+    "resim": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop"
+  },
+  {
+    "id": 4,
+    "ad": "Hacı Bayram Veli Camii",
+    "lat": 39.9180,
+    "lng": 32.8546,
+    "aciklama": "Ankara'nın en eski ve önemli dini merkezlerinden biri.",
+    "resim": "https://images.unsplash.com/photo-1564441286865-8987f3ae9c15?w=600&h=400&fit=crop"
+  },
+  {
+    "id": 5,
+    "ad": "Kocatepe Camii",
+    "lat": 39.9516,
+    "lng": 32.8719,
+    "aciklama": "Modern mimarisiyle dikkat çeken, Ankara'nın en büyük camii.",
+    "resim": "https://images.unsplash.com/photo-1559826260-dc66d52bef19?w=600&h=400&fit=crop"
+  }
+]
